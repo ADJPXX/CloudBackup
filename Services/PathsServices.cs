@@ -93,4 +93,8 @@ public static class PathsService
     public static readonly string RivaPluginsInC = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86), "RivaTuner Statistics Server", "Plugins");
 
     public static readonly string RivaPluginsInD = Path.Combine(BackupDrive, "Riva", "Plugins");
+
+    public static readonly string NzxtCamInC = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "NZXT CAM");
+
+    public static readonly string NzxtCamInD = Path.Combine(BackupDrive, "NZXT CAM");
 }
