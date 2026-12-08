@@ -6,9 +6,9 @@ public static class PathsService
     
     public const string BackupDriveLetter = @"D:\";
 
-    public const string BackupDrive = @"D:\Backups\";
+    public const string BackupDrive = $@"{BackupDriveLetter}Backups\";
 
-    public const string BackupCodes = @"D:\Codigos\";
+    public const string BackupCodes = $@"{BackupDriveLetter}Codigos\";
 
     private static readonly string ExeDirectory = AppDomain.CurrentDomain.BaseDirectory;
     
